@@ -1,8 +1,8 @@
 
 /* javascript */
 
-// [AI-Assisted: Copilot SDK | 2026-11-09]
-// Intent: Map the updated Digital Doppelganger answer values to the existing four-way scoring logic.
+// [AI-Assisted: Copilot SDK | 2026-11-27]
+// Intent: Keep result artwork matched to each character shown by the quiz.
 function getAnswers() {
   var c1counter = 0;
   var c2counter = 0;
@@ -135,43 +135,40 @@ function getAnswers() {
           case counterCheck[0]:
             resultHeader.innerHTML = "YOU GOT: JAKE";
             resultImg.src =
-              "assets/img/111Jake.jpg";
+              "assets/img/jakenew.jpg";
             break;
 
           case counterCheck[1]:
-            resultHeader.innerHTML = "YOU GOT: GINA";
+            resultHeader.innerHTML = "YOU GOT: AMY";
             resultImg.src =
-              "assets/img/111Gina.jpg";
+              "assets/img/amynew.jpg";
             break;
 
           case counterCheck[2]:
             resultHeader.innerHTML = "YOU GOT: TERRY";
             resultImg.src =
-              "assets/img/111Terry.jpg";
+              "assets/img/terrynew.jpg";
             break;
 
           case counterCheck[3]:
             resultHeader.innerHTML = "YOU GOT: RAYMOND";
             resultImg.src =
-              "assets/img/111Raymond.jpg";
+              "assets/img/raymondnew.jpg";
             break;
         }
       }
     }
 
     if (counterCheck[0] == max && counterCheck[1] == max) {
-      resultHeader.innerHTML = "YOU GOT: AMY";
+      resultHeader.innerHTML = "YOU GOT: GINA";
       resultImg.src =
-        "assets/img/111Amy.jpg";
+        "assets/img/ginanew.jpg";
     } else if (counterCheck[2] == max && counterCheck[3] == max) {
       resultHeader.innerHTML = "YOU GOT: ROSA";
       resultImg.src =
-        "assets/img/111Rosa.jpg";
-    } else if (mostPicked == 0) {
-      resultHeader.innerHTML = "YOU GOT: KIM KARDASHIAN";
-      resultImg.src =
-        "assets/img/Kim Kardashian jpg.jpg";
+        "assets/img/rosanew.jpg";
     }
+
   }
 
   function inc1() {
