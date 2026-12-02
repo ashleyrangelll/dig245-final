@@ -1,8 +1,8 @@
 
 /* javascript */
 
-// [AI-Assisted: Copilot SDK | 2026-11-27]
-// Intent: Keep result artwork matched to each character shown by the quiz.
+// [AI-Assisted: Copilot SDK | 2026-12-02]
+// Intent: Keep quiz navigation manual and provide Gina/Rosa results when no character scores above two.
 function getAnswers() {
   var c1counter = 0;
   var c2counter = 0;
@@ -14,8 +14,6 @@ function getAnswers() {
   var amazonOrder = document.getElementsByName("amazonOrder");
   var activity = document.getElementsByName("activity");
   var soulAge = document.getElementsByName("soulAge");
-
-  var qLocation = document.getElementsByClassName("questionBanner");
 
   for (var socialMediaChoice in socialMedia) {
     if (socialMedia[socialMediaChoice].checked) {
@@ -33,7 +31,6 @@ function getAnswers() {
           inc4();
           break;
       }
-      window.scrollTo(0, qLocation[1].offsetTop);
     }
   }
 
@@ -53,7 +50,6 @@ function getAnswers() {
           inc4();
           break;
       }
-      window.scrollTo(0, qLocation[2].offsetTop);
     }
   }
 
@@ -73,7 +69,6 @@ function getAnswers() {
           inc4();
           break;
       }
-      window.scrollTo(0, qLocation[3].offsetTop);
     }
   }
 
@@ -93,7 +88,6 @@ function getAnswers() {
           inc4();
           break;
       }
-      window.scrollTo(0, qLocation[4].offsetTop);
     }
   }
 
@@ -124,7 +118,6 @@ function getAnswers() {
 
   if (c1counter + c2counter + c3counter + c4counter > 4) {
     countChoices();
-    window.scrollTo(0, qLocation[5].offsetTop);
   }
 
   function countChoices() {
@@ -167,6 +160,14 @@ function getAnswers() {
       resultHeader.innerHTML = "YOU GOT: ROSA";
       resultImg.src =
         "assets/img/rosanew.jpg";
+    } else if (mostPicked <= max) {
+      if (counterCheck[0] + counterCheck[1] > counterCheck[2] + counterCheck[3]) {
+        resultHeader.innerHTML = "YOU GOT: GINA";
+        resultImg.src = "assets/img/ginanew.jpg";
+      } else {
+        resultHeader.innerHTML = "YOU GOT: ROSA";
+        resultImg.src = "assets/img/rosanew.jpg";
+      }
     }
 
   }

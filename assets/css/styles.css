@@ -102,7 +102,7 @@ h2 {
 
 .grid {
 	width: 100%;
-	margin: 0.5vh 0;
+	margin: 1rem 0;
 	align-items: center;
 
 }
@@ -120,9 +120,6 @@ input[type=radio]:checked + label>img {
 }
 
 
-/* [AI-Assisted: Copilot SDK | 2026-11-27]
- * Intent: Align question headings with the expanded quiz choice cards.
- */
 .questionBanner {
 	font-family: "Lato", "Open Sans";
 	background-color: rgb(27, 107, 147);
@@ -142,12 +139,12 @@ input[type=radio]:checked + label>img {
 }
 
 
-/* [AI-Assisted: Copilot SDK | 2026-11-27]
- * Intent: Keep choices in two desktop columns and one phone column.
+/* [AI-Assisted: Copilot SDK | 2026-12-02]
+ * Intent: Show choices in one desktop row with tablet and phone breakpoints.
  */
 .sectionWrapper {
 	display: grid;
-	grid-template-columns: repeat(2, minmax(0, 1fr));
+	grid-template-columns: repeat(4, minmax(0, 1fr));
 	gap: 0.35rem 1rem;
 	margin: auto;
 	padding: 0 2vw;
@@ -213,6 +210,51 @@ input[type=radio]:checked + label>img {
 	width: 80vw;
 	height: auto;
 	display: flex;
+}
+
+.pageFooter {
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+	gap: 0.75rem;
+	padding: 1.5rem 1rem;
+}
+
+.footerButton {
+	padding: 0.65rem 1rem;
+	border-radius: 0.5rem;
+	background-color: #fbec02;
+	color: #000000;
+	font-family: "Lato", "Open Sans";
+	text-align: center;
+}
+
+.aboutSection {
+	padding: 1rem 2vw 2rem;
+	text-align: center;
+	scroll-margin-top: 1rem;
+}
+
+.aboutSection h2 {
+	margin: 0 0 1rem;
+	color: #ffffff;
+	font-family: "Lato", "Open Sans";
+	font-size: clamp(1.5rem, 3vw, 2rem);
+	text-align: center;
+}
+
+.aboutSection img {
+	display: block;
+	width: 100%;
+	max-width: 1200px;
+	height: auto;
+	margin: 0 auto;
+}
+
+@media only screen and (min-width: 601px) and (max-width: 900px) {
+	.sectionWrapper {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
 }
 
 @media only screen and (max-width: 400px) {
