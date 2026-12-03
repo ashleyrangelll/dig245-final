@@ -1,8 +1,6 @@
 
 /* javascript */
 
-// [AI-Assisted: Copilot SDK | 2026-12-02]
-// Intent: Keep quiz navigation manual and provide Gina/Rosa results when no character scores above two.
 function getAnswers() {
   var c1counter = 0;
   var c2counter = 0;
