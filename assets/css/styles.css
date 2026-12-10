@@ -99,6 +99,13 @@ h2 {
 	text-align: center;
 }
 
+/* [AI-Assisted: Copilot SDK | 2026-12-10] Intent: Center the about-section tagline button. */
+.aboutTagline {
+	display: block;
+	width: fit-content;
+	margin: 0 auto;
+}
+
 
 .grid {
 	width: 100%;
@@ -298,5 +305,6 @@ input[type=radio]:checked + label>img {
 	.sections img {
 		width: min(52vw, 210px);
 	}
+
 
 }
